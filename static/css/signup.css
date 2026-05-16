@@ -1,0 +1,26 @@
+.signup-layout {
+  min-height: calc(100vh - 180px);
+  display: grid;
+  place-items: center;
+}
+
+.signup-card {
+  width: min(100%, 520px);
+  padding: 1.6rem;
+  border-radius: 32px;
+}
+
+.signup-card h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.1rem;
+}
+
+.signup-card p {
+  margin: 0 0 1.5rem;
+  color: var(--text-soft);
+}
+
+.signup-card form {
+  display: grid;
+  gap: 1rem;
+}

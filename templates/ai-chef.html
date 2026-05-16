@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chef | What Should I Eat?</title>
+    <link rel="stylesheet" href="/static/css/global.css">
+    <link rel="stylesheet" href="/static/css/navbar.css">
+    <link rel="stylesheet" href="/static/css/footer.css">
+    <link rel="stylesheet" href="/static/css/ai-chef.css">
+  </head>
+  <body data-theme="dark">
+    <div id="appShell"></div>
+    <main class="page-shell chef-main">
+      <section class="section-heading">
+        <div>
+          <h1>AI Chef Assistant</h1>
+          <p>Ask for practical meal ideas, calorie-conscious dinners, pantry-only recipes, and more.</p>
+        </div>
+      </section>
+      <section class="chef-layout">
+        <article class="chef-form-card glass-panel">
+          <form id="chefForm" class="chef-prompt-grid">
+            <div class="field">
+              <label for="chefPrompt">What do you want to eat?</label>
+              <textarea id="chefPrompt" name="prompt" rows="6" placeholder="Cheap meals for students" required></textarea>
+            </div>
+            <div class="form-grid">
+              <div class="field">
+                <label for="chefDiet">Diet preference</label>
+                <select id="chefDiet" name="diet">
+                  <option value="balanced">Balanced</option>
+                  <option value="vegetarian">Vegetarian</option>
+                  <option value="vegan">Vegan</option>
+                  <option value="high-protein">High Protein</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="chefCuisine">Cuisine preference</label>
+                <select id="chefCuisine" name="cuisine">
+                  <option value="Any">Any</option>
+                  <option value="Indian">Indian</option>
+                  <option value="Italian">Italian</option>
+                  <option value="Mexican">Mexican</option>
+                  <option value="Mediterranean">Mediterranean</option>
+                </select>
+              </div>
+            </div>
+            <button class="btn btn-primary" type="submit">Ask AI Chef</button>
+          </form>
+          <div style="margin-top:1rem;">
+            <p class="muted">Try a prompt:</p>
+            <div class="chef-example-list">
+              <button class="chip" type="button" data-example-prompt="Cheap meals for students">Cheap meals for students</button>
+              <button class="chip" type="button" data-example-prompt="High protein breakfast">High protein breakfast</button>
+              <button class="chip" type="button" data-example-prompt="Dinner under 500 calories">Dinner under 500 calories</button>
+              <button class="chip" type="button" data-example-prompt="Meals using only eggs and bread">Meals using only eggs and bread</button>
+            </div>
+          </div>
+        </article>
+        <article class="chef-results-card glass-panel" id="chefResults">
+          <div class="empty-state">
+            <div>
+              <h3>Ask your first question</h3>
+              <p class="muted">Gemini-powered suggestions will appear here with ingredients, calories, and simple steps.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+    </main>
+    <div id="appFooter"></div>
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/theme.js"></script>
+    <script src="/static/js/components.js"></script>
+    <script src="/static/js/app.js"></script>
+    <script src="/static/js/aiChef.js"></script>
+  </body>
+</html>

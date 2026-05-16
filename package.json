@@ -1,0 +1,27 @@
+{
+  "name": "what-should-i-eat",
+  "version": "1.0.0",
+  "description": "Modern full-stack meal recommendation web app with Spoonacular and Gemini integration.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "keywords": [
+    "food",
+    "express",
+    "mongodb",
+    "gemini",
+    "spoonacular"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "connect-mongo": "^5.1.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-session": "^1.18.1",
+    "mongoose": "^8.7.1"
+  }
+}

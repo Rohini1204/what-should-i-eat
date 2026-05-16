@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What Should I Eat?</title>
+    <link rel="stylesheet" href="/static/css/global.css">
+    <link rel="stylesheet" href="/static/css/navbar.css">
+    <link rel="stylesheet" href="/static/css/footer.css">
+    <link rel="stylesheet" href="/static/css/components.css">
+    <link rel="stylesheet" href="/static/css/home.css">
+  </head>
+  <body data-theme="dark">
+    <div id="appShell"></div>
+    <main class="page-shell home-main">
+      <section class="hero-panel glass-panel">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="tag">Smart meal discovery for every mood</span>
+            <h1>Find food that fits your cravings, budget, and goals.</h1>
+            <p>
+              Explore curated categories, filter recipes with precision, search by ingredients you already have,
+              and use AI Chef for personalized meal ideas powered by Gemini.
+            </p>
+            <div class="hero-actions">
+              <a href="#discover" class="btn btn-primary">Explore Meals</a>
+              <a href="/ai-chef" class="btn btn-secondary">Try AI Chef</a>
+            </div>
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <strong>6</strong>
+                <span class="muted">curated categories</span>
+              </div>
+              <div class="hero-stat">
+                <strong>AI</strong>
+                <span class="muted">Gemini-powered suggestions</span>
+              </div>
+              <div class="hero-stat">
+                <strong>Fast</strong>
+                <span class="muted">ingredient-first discovery</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <article class="floating-card top">
+              <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=900&q=80" alt="Healthy bowl">
+              <strong>High-protein lunch</strong>
+              <p class="muted">Fresh, colorful, and gym-friendly.</p>
+            </article>
+            <article class="floating-card bottom">
+              <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80" alt="Fresh meal">
+              <strong>Student budget dinner</strong>
+              <p class="muted">Quick ingredients, strong flavor, less stress.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="card panel-card glass-panel">
+        <div class="section-heading">
+          <div>
+            <h2>Meal Categories</h2>
+            <p>Jump straight into the kind of food you feel like eating right now.</p>
+          </div>
+        </div>
+        <div class="category-grid">
+          <button class="chip active" data-category="Comfort Food">Comfort Food</button>
+          <button class="chip" data-category="Healthy Meals">Healthy Meals</button>
+          <button class="chip" data-category="Budget Meals">Budget Meals</button>
+          <button class="chip" data-category="Gym Meals">Gym Meals</button>
+          <button class="chip" data-category="Quick Snacks">Quick Snacks</button>
+          <button class="chip" data-category="Random Meals">Random Meals</button>
+        </div>
+      </section>
+
+      <section class="panel-grid" id="discover">
+        <article class="filters-panel glass-panel">
+          <div class="section-heading">
+            <div>
+              <h2>Recommendation Filters</h2>
+              <p>Dial in meals by mood, cost, calories, cuisine, and diet style.</p>
+            </div>
+          </div>
+          <form id="filtersForm" class="form-grid">
+            <div class="field">
+              <label for="mood">Mood</label>
+              <select name="mood" id="mood">
+                <option value="">Any</option>
+                <option value="cozy">Cozy</option>
+                <option value="energetic">Energetic</option>
+                <option value="focused">Focused</option>
+                <option value="indulgent">Indulgent</option>
+                <option value="relaxed">Relaxed</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="budget">Budget</label>
+              <select name="budget" id="budget">
+                <option value="">Any</option>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="calories">Calories under</label>
+              <input type="number" name="calories" id="calories" placeholder="500">
+            </div>
+            <div class="field">
+              <label for="cuisine">Cuisine</label>
+              <select name="cuisine" id="cuisine">
+                <option value="Any">Any</option>
+                <option value="Italian">Italian</option>
+                <option value="Indian">Indian</option>
+                <option value="Mexican">Mexican</option>
+                <option value="Mediterranean">Mediterranean</option>
+                <option value="American">American</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="diet">Diet</label>
+              <select name="diet" id="diet">
+                <option value="Any">Any</option>
+                <option value="vegetarian">Vegetarian</option>
+                <option value="vegan">Vegan</option>
+                <option value="high-protein">High Protein</option>
+                <option value="gluten free">Gluten Free</option>
+              </select>
+            </div>
+            <div class="field" style="align-self:end;">
+              <button class="btn btn-primary" type="submit">Find Meals</button>
+            </div>
+          </form>
+        </article>
+
+        <article class="roulette-panel glass-panel">
+          <div class="section-heading">
+            <div>
+              <h2>Random Meal Roulette</h2>
+              <p>When you cannot decide, let the app surprise you with something new.</p>
+            </div>
+          </div>
+          <button class="btn btn-primary" id="surpriseBtn" type="button">Surprise Me</button>
+          <div class="roulette-display" id="rouletteDisplay">
+            <div>
+              <strong>Tap the button to spin.</strong>
+              <p class="muted">A random recipe will land here with a little motion.</p>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="ingredients-panel glass-panel">
+        <div class="section-heading">
+          <div>
+            <h2>Ingredient-Based Search</h2>
+            <p>Type what is already in your kitchen and get possible recipes instantly.</p>
+          </div>
+        </div>
+        <form id="ingredientsForm" class="form-grid">
+          <div class="field" style="grid-column:1 / -1;">
+            <label for="ingredientsInput">Ingredients</label>
+            <input id="ingredientsInput" type="text" placeholder="eggs, bread, cheese">
+          </div>
+          <div class="field" style="align-self:end;">
+            <button class="btn btn-primary" type="submit">Search by Ingredients</button>
+          </div>
+        </form>
+        <div class="ingredients-list" id="ingredientResults"></div>
+      </section>
+
+      <section>
+        <div class="section-heading">
+          <div>
+            <h2>Recommended Meals</h2>
+            <p>Fresh recipe cards with calories, time, and one-click save actions.</p>
+          </div>
+        </div>
+        <div id="recommendedMeals"></div>
+      </section>
+    </main>
+    <div id="appFooter"></div>
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/theme.js"></script>
+    <script src="/static/js/components.js"></script>
+    <script src="/static/js/app.js"></script>
+    <script src="/static/js/home.js"></script>
+  </body>
+</html>

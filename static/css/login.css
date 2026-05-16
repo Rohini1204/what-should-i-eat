@@ -1,0 +1,31 @@
+.auth-layout {
+  min-height: calc(100vh - 180px);
+  display: grid;
+  place-items: center;
+}
+
+.auth-card {
+  width: min(100%, 480px);
+  padding: 1.6rem;
+  border-radius: 32px;
+}
+
+.auth-card h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2.1rem;
+}
+
+.auth-card p {
+  margin: 0 0 1.5rem;
+  color: var(--text-soft);
+}
+
+.auth-card form {
+  display: grid;
+  gap: 1rem;
+}
+
+.auth-card .foot-link {
+  margin-top: 1rem;
+  text-align: center;
+}

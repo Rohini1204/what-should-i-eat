@@ -1,0 +1,58 @@
+.home-main {
+  display: grid;
+  gap: 1.6rem;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.category-card {
+  padding: 1.15rem;
+  border-radius: 24px;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.category-card strong {
+  font-size: 1.02rem;
+}
+
+.filters-panel,
+.ingredients-panel,
+.roulette-panel {
+  padding: 1.35rem;
+  border-radius: 28px;
+}
+
+.ingredients-list {
+  margin-top: 1rem;
+}
+
+.roulette-display {
+  min-height: 120px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  border-radius: 24px;
+  border: 1px dashed var(--border);
+  margin-top: 1rem;
+  padding: 1rem;
+}
+
+.roulette-display.spinning {
+  animation: pulseScale 0.55s ease-in-out infinite;
+}
+
+@keyframes pulseScale {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.02);
+  }
+}

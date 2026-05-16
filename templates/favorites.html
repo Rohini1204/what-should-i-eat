@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorites | What Should I Eat?</title>
+    <link rel="stylesheet" href="/static/css/global.css">
+    <link rel="stylesheet" href="/static/css/navbar.css">
+    <link rel="stylesheet" href="/static/css/footer.css">
+    <link rel="stylesheet" href="/static/css/components.css">
+    <link rel="stylesheet" href="/static/css/favorites.css">
+  </head>
+  <body data-theme="dark">
+    <div id="appShell"></div>
+    <main class="page-shell favorites-main">
+      <section class="favorites-toolbar">
+        <div>
+          <h1>Your Favorite Meals</h1>
+          <p class="muted">Everything you saved for later, all in one curated space.</p>
+        </div>
+        <span class="tag"><span id="favoritesCount">0</span> saved</span>
+      </section>
+      <section id="favoritesGrid"></section>
+    </main>
+    <div id="appFooter"></div>
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/theme.js"></script>
+    <script src="/static/js/components.js"></script>
+    <script src="/static/js/app.js"></script>
+    <script src="/static/js/favorites.js"></script>
+  </body>
+</html>

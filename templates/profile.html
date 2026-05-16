@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile | What Should I Eat?</title>
+    <link rel="stylesheet" href="/static/css/global.css">
+    <link rel="stylesheet" href="/static/css/navbar.css">
+    <link rel="stylesheet" href="/static/css/footer.css">
+    <link rel="stylesheet" href="/static/css/components.css">
+    <link rel="stylesheet" href="/static/css/profile.css">
+  </head>
+  <body data-theme="dark">
+    <div id="appShell"></div>
+    <main class="page-shell profile-main">
+      <section class="section-heading">
+        <div>
+          <h1>Your Profile</h1>
+          <p>Manage your food preferences, saved meals, and theme settings in one place.</p>
+        </div>
+      </section>
+      <section class="profile-grid">
+        <article class="profile-card glass-panel" id="profileState">
+          <div class="loading-state"><div class="spinner"></div></div>
+        </article>
+        <article class="preferences-card glass-panel">
+          <h2>Dietary Preferences</h2>
+          <form id="preferencesForm" class="form-grid">
+            <div class="field">
+              <label for="profile-diet">Diet</label>
+              <select id="profile-diet" name="diet">
+                <option value="balanced">Balanced</option>
+                <option value="vegetarian">Vegetarian</option>
+                <option value="vegan">Vegan</option>
+                <option value="high-protein">High Protein</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="profile-cuisine">Cuisine</label>
+              <select id="profile-cuisine" name="cuisine">
+                <option value="Any">Any</option>
+                <option value="Italian">Italian</option>
+                <option value="Indian">Indian</option>
+                <option value="Mexican">Mexican</option>
+                <option value="Mediterranean">Mediterranean</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="profile-budget">Budget</label>
+              <select id="profile-budget" name="budget">
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="profile-theme">Theme</label>
+              <select id="profile-theme" name="theme">
+                <option value="dark">Dark</option>
+                <option value="light">Light</option>
+              </select>
+            </div>
+            <div class="field" style="align-self:end;">
+              <button class="btn btn-primary" type="submit">Save Preferences</button>
+            </div>
+          </form>
+        </article>
+      </section>
+      <section class="saved-card glass-panel">
+        <div class="section-heading">
+          <div>
+            <h2>Recently Saved Meals</h2>
+            <p>A quick snapshot of the recipes you liked enough to keep.</p>
+          </div>
+          <a href="/favorites" class="btn btn-secondary">Open favorites</a>
+        </div>
+        <div class="saved-mini-list" id="savedMiniList"></div>
+      </section>
+    </main>
+    <div id="appFooter"></div>
+    <script src="/static/js/api.js"></script>
+    <script src="/static/js/theme.js"></script>
+    <script src="/static/js/components.js"></script>
+    <script src="/static/js/app.js"></script>
+    <script src="/static/js/profile.js"></script>
+  </body>
+</html>

@@ -1,0 +1,48 @@
+.profile-main {
+  display: grid;
+  gap: 1.4rem;
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 1.25rem;
+}
+
+.profile-card,
+.preferences-card,
+.saved-card {
+  padding: 1.35rem;
+  border-radius: 30px;
+}
+
+.profile-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 1rem;
+}
+
+.saved-mini-list {
+  display: grid;
+  gap: 0.8rem;
+}
+
+.saved-mini-item {
+  display: flex;
+  gap: 0.9rem;
+  align-items: center;
+}
+
+.saved-mini-item img {
+  width: 62px;
+  height: 62px;
+  border-radius: 18px;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+}

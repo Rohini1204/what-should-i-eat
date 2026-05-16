@@ -1,0 +1,52 @@
+.chef-main {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.chef-layout {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 1.25rem;
+}
+
+.chef-form-card,
+.chef-results-card {
+  padding: 1.35rem;
+  border-radius: 30px;
+}
+
+.chef-prompt-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.chef-example-list {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.chef-result-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.chef-result-item {
+  padding: 1rem;
+  border-radius: 24px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.chef-result-item ol {
+  margin: 0.75rem 0 0;
+  padding-left: 1.1rem;
+  display: grid;
+  gap: 0.6rem;
+}
+
+@media (max-width: 960px) {
+  .chef-layout {
+    grid-template-columns: 1fr;
+  }
+}
